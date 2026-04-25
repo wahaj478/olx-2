@@ -1,0 +1,114 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f6f7fb;
+    
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #00a49f;
+}
+
+.search {
+    width: 40%;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.header-right button {
+    margin-left: 10px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.login {
+    background: transparent;
+    border: 1px solid #00a49f;
+    color: #00a49f;
+}
+
+.sell {
+    background: #00a49f;
+    color: white;
+}
+
+.container {
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+   width: 300px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 12px;
+}
+
+.title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.price {
+    color: #00a49f;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.desc {
+    font-size: 13px;
+    color: gray;
+}
+
+.btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background: #00a49f;
+    color: white;
+    border-radius: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #002f34;
+    color: white;
+    margin-top: 20px;
+}
